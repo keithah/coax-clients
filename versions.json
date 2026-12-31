@@ -1,10 +1,10 @@
 {
   "android": {
-    "versionCode": 261231107,
-    "versionName": "0.1.6",
+    "versionCode": 261231128,
+    "versionName": "0.1.7",
     "file": "android/coax.apk",
     "size": 9383818,
-    "sha256": "e0c40f963dc5df2bd11faecf41a3c2c17545f78c1e7aae297f95c2fcc394a391"
+    "sha256": "2d6cf2932c0e907213c75b6d5c71b09157e3bb6c71a644145b51aac22a233208"
   },
   "windows": {
     "versionCode": 261231128,
