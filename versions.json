@@ -7,12 +7,12 @@
     "sha256": "e0c40f963dc5df2bd11faecf41a3c2c17545f78c1e7aae297f95c2fcc394a391"
   },
   "windows": {
-    "versionCode": 261231107,
-    "versionName": "0.1.6",
-    "file": "Coax-TV-0.1.6-windows-x64.zip",
-    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6-windows-x64.zip",
-    "size": 161579448,
-    "sha256": "3b135b3ece8816a5887602d0afaa060862e8b0948fb75695595d980969b67c68"
+    "versionCode": 261231128,
+    "versionName": "0.1.7",
+    "file": "Coax-TV-0.1.7-windows-x64.zip",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7-windows-x64.zip",
+    "size": 161580683,
+    "sha256": "72bff6fa904165f301efb00125cc5f8d154a4a044c53cb700bd965c2a00b9d16"
   },
   "linux": {
     "versionCode": 261231107,
