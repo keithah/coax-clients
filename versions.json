@@ -1,41 +1,41 @@
 {
   "android": {
-    "versionCode": 261231128,
-    "versionName": "0.1.7",
+    "versionCode": 261231504,
+    "versionName": "0.1.8",
     "file": "android/coax.apk",
-    "size": 9383818,
-    "sha256": "2d6cf2932c0e907213c75b6d5c71b09157e3bb6c71a644145b51aac22a233208"
+    "size": 9401238,
+    "sha256": "e5d32b86402a3ef326e1df06572bfdd26b5bb0ef6bfdfafa69b14dfdbf1e5161"
   },
   "windows": {
-    "versionCode": 261231128,
-    "versionName": "0.1.7",
-    "file": "Coax-TV-0.1.7-windows-x64.zip",
-    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7-windows-x64.zip",
-    "size": 161580683,
-    "sha256": "72bff6fa904165f301efb00125cc5f8d154a4a044c53cb700bd965c2a00b9d16"
+    "versionCode": 261231504,
+    "versionName": "0.1.8",
+    "file": "Coax-TV-0.1.8-windows-x64.zip",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-windows-x64.zip",
+    "size": 161582208,
+    "sha256": "c9f344e6688057b2efcd68b8f6cd9abb49bdf92e06d37643368565bc81553b0d"
   },
   "linux": {
-    "versionCode": 261231128,
-    "versionName": "0.1.7",
-    "file": "Coax-TV-0.1.7.flatpak",
-    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7.flatpak",
-    "size": 95486760,
-    "sha256": "4e6ce3cd730fda6b9f073dcc4d2c4e37ec729779691bfbf55cd6eabfdf291b17"
+    "versionCode": 261231504,
+    "versionName": "0.1.8",
+    "file": "Coax-TV-0.1.8.flatpak",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8.flatpak",
+    "size": 95552584,
+    "sha256": "83b3674cc57efbfedb683085409ebb9c04432692bd355c0b65f3b1140b16c097"
   },
   "web": {
-    "versionCode": 261231107,
-    "versionName": "0.1.6",
-    "file": "Coax-TV-0.1.6-web.tar.gz",
-    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6-web.tar.gz",
-    "size": 14717261,
-    "sha256": "f256874e4957ec9ab3b6ca095d8406965c53940056840f9494be27b227efc8e6"
+    "versionCode": 261231504,
+    "versionName": "0.1.8",
+    "file": "Coax-TV-0.1.8-web.tar.gz",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-web.tar.gz",
+    "size": 14719253,
+    "sha256": "a78e65afbd67612a30e4e11b6c01ee689402802765136065512654017e379d86"
   },
   "macos": {
-    "versionCode": 261231128,
-    "versionName": "0.1.7",
-    "file": "Coax-TV-0.1.7-mac-arm64.zip",
-    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7-mac-arm64.zip",
-    "size": 124789777,
-    "sha256": "e35c9cd280e1b3cf747450094a563ca6c0b81ada1a2c21ea8c721605766e752d"
+    "versionCode": 261231504,
+    "versionName": "0.1.8",
+    "file": "Coax-TV-0.1.8-mac-arm64.zip",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-mac-arm64.zip",
+    "size": 124730700,
+    "sha256": "6dc6a439dbfd8ff31f95c63efd567c064ee38747093457d482efd9967b1da441"
   }
 }

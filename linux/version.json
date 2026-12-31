@@ -1,8 +1,8 @@
 {
-  "versionCode": 261231128,
-  "versionName": "0.1.7",
-  "file": "Coax-TV-0.1.7.flatpak",
-  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7.flatpak",
-  "size": 95486760,
-  "sha256": "4e6ce3cd730fda6b9f073dcc4d2c4e37ec729779691bfbf55cd6eabfdf291b17"
+  "versionCode": 261231504,
+  "versionName": "0.1.8",
+  "file": "Coax-TV-0.1.8.flatpak",
+  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8.flatpak",
+  "size": 95552584,
+  "sha256": "83b3674cc57efbfedb683085409ebb9c04432692bd355c0b65f3b1140b16c097"
 }

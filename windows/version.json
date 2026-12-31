@@ -1,8 +1,8 @@
 {
-  "versionCode": 261231128,
-  "versionName": "0.1.7",
-  "file": "Coax-TV-0.1.7-windows-x64.zip",
-  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.7/Coax-TV-0.1.7-windows-x64.zip",
-  "size": 161580683,
-  "sha256": "72bff6fa904165f301efb00125cc5f8d154a4a044c53cb700bd965c2a00b9d16"
+  "versionCode": 261231504,
+  "versionName": "0.1.8",
+  "file": "Coax-TV-0.1.8-windows-x64.zip",
+  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-windows-x64.zip",
+  "size": 161582208,
+  "sha256": "c9f344e6688057b2efcd68b8f6cd9abb49bdf92e06d37643368565bc81553b0d"
 }

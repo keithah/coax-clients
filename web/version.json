@@ -1,8 +1,8 @@
 {
-  "versionCode": 261231107,
-  "versionName": "0.1.6",
-  "file": "Coax-TV-0.1.6-web.tar.gz",
-  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6-web.tar.gz",
-  "size": 14717261,
-  "sha256": "f256874e4957ec9ab3b6ca095d8406965c53940056840f9494be27b227efc8e6"
+  "versionCode": 261231504,
+  "versionName": "0.1.8",
+  "file": "Coax-TV-0.1.8-web.tar.gz",
+  "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-web.tar.gz",
+  "size": 14719253,
+  "sha256": "a78e65afbd67612a30e4e11b6c01ee689402802765136065512654017e379d86"
 }
