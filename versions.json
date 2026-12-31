@@ -5,5 +5,29 @@
     "file": "android/coax.apk",
     "size": 9383818,
     "sha256": "e0c40f963dc5df2bd11faecf41a3c2c17545f78c1e7aae297f95c2fcc394a391"
+  },
+  "windows": {
+    "versionCode": 261231107,
+    "versionName": "0.1.6",
+    "file": "Coax-TV-0.1.6-windows-x64.zip",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6-windows-x64.zip",
+    "size": 161579448,
+    "sha256": "3b135b3ece8816a5887602d0afaa060862e8b0948fb75695595d980969b67c68"
+  },
+  "linux": {
+    "versionCode": 261231107,
+    "versionName": "0.1.6",
+    "file": "Coax-TV-0.1.6.flatpak",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6.flatpak",
+    "size": 95506768,
+    "sha256": "a1e0cac02020f05b72d0ff6d1aca89400cde61a3120d2cb87f8c78f8ed62cc61"
+  },
+  "web": {
+    "versionCode": 261231107,
+    "versionName": "0.1.6",
+    "file": "Coax-TV-0.1.6-web.tar.gz",
+    "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.6/Coax-TV-0.1.6-web.tar.gz",
+    "size": 14717261,
+    "sha256": "f256874e4957ec9ab3b6ca095d8406965c53940056840f9494be27b227efc8e6"
   }
 }
