@@ -23,12 +23,12 @@
     "sha256": "058840247f20fbdc6aecb6dbd0eb91c71eb0154b12a10d4098cd9502f712d933"
   },
   "web": {
-    "versionCode": 270102221,
+    "versionCode": 270102788,
     "versionName": "0.1.8",
     "file": "Coax-TV-0.1.8-web.tar.gz",
     "url": "https://github.com/keithah/coax-clients/releases/download/v0.1.8/Coax-TV-0.1.8-web.tar.gz",
-    "size": 14727665,
-    "sha256": "2dfaae0b34785069e9c7a33c1330dbe76be92a2a8ad0433e9890af369fa9960b"
+    "size": 14720621,
+    "sha256": "57c833dd9e139db424d2fdbc446c74c82ebe145ac1913c25c4eeb2a722710e71"
   },
   "macos": {
     "versionCode": 270102221,
